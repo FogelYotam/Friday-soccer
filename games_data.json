@@ -40760,5 +40760,90 @@
     ],
     "scoreA": 3,
     "scoreB": 4
+  },
+  {
+    "date": "12/11/2026",
+    "teamA": [
+      {
+        "name": "זלציקי",
+        "goals": 2,
+        "assists": 1
+      },
+      {
+        "name": "און",
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "name": "ניר",
+        "goals": 0,
+        "assists": 1
+      },
+      {
+        "name": "טל",
+        "goals": 2,
+        "assists": 0
+      },
+      {
+        "name": "אייל",
+        "goals": 1,
+        "assists": 2
+      },
+      {
+        "name": "רפי",
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "name": "קצל",
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "name": "עצמי",
+        "goals": 1,
+        "assists": 0
+      }
+    ],
+    "teamB": [
+      {
+        "name": "עידן",
+        "goals": 1,
+        "assists": 0
+      },
+      {
+        "name": "פוגל",
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "name": "דן",
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "name": "פלד",
+        "goals": 1,
+        "assists": 1
+      },
+      {
+        "name": "רן",
+        "goals": 1,
+        "assists": 0
+      },
+      {
+        "name": "רמי",
+        "goals": 1,
+        "assists": 0
+      },
+      {
+        "name": "ירון",
+        "goals": 0,
+        "assists": 0
+      }
+    ],
+    "scoreA": 6,
+    "scoreB": 4,
+    "mvp": "טל"
   }
 ]
