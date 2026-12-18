@@ -40845,5 +40845,70 @@
     "scoreA": 6,
     "scoreB": 4,
     "mvp": "טל"
+  },
+  {
+    "date": "12/18/2026",
+    "teamA": [
+      {
+        "name": "פוגל",
+        "goals": 1,
+        "assists": 0
+      },
+      {
+        "name": "טל",
+        "goals": 0,
+        "assists": 1
+      },
+      {
+        "name": "אמיר",
+        "goals": 1,
+        "assists": 0
+      },
+      {
+        "name": "זיו",
+        "goals": 2,
+        "assists": 0
+      },
+      {
+        "name": "רפי",
+        "goals": 0,
+        "assists": 0
+      }
+    ],
+    "teamB": [
+      {
+        "name": "עידן",
+        "goals": 4,
+        "assists": 0
+      },
+      {
+        "name": "זליצקי",
+        "goals": 0,
+        "assists": 1
+      },
+      {
+        "name": "אורן",
+        "goals": 0,
+        "assists": 0
+      },
+      {
+        "name": "ליאון",
+        "goals": 0,
+        "assists": 1
+      },
+      {
+        "name": "עודד",
+        "goals": 0,
+        "assists": 1
+      },
+      {
+        "name": "ירון",
+        "goals": 0,
+        "assists": 0
+      }
+    ],
+    "scoreA": 4,
+    "scoreB": 4,
+    "mvp": "עידן"
   }
 ]
