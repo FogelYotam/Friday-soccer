@@ -16,6 +16,10 @@ EXCEL_PATH = r'C:\Users\shlom\OneDrive\Documents\כדורגל שישי\כדור�
 if not _os.path.exists(EXCEL_PATH):
     EXCEL_PATH = _os.path.join(_DIR, 'soccer.xlsx')
 OUT_PATH   = _os.path.join(_DIR, 'dashboard.html')
+# The Excel MVP/WG totals already include every game up to this date (M/D/YYYY).
+# MVP/WG recorded in games_data.json up to this date are skipped, so they aren't
+# counted twice. Update it if the 2026 sheet in the Excel is ever refreshed.
+EXCEL_BONUS_THROUGH = '4/24/2026'
 
 MERGE_MAP = {
     "אסף ד":            "אסף",
@@ -194,10 +198,17 @@ def compute_stats(games):
 
     return {'players': players, 'byYear': by_year, 'pairs': pairs, 'rivals': rivals}
 
-def read_games_bonus(games):
+def _date_key(date_str):
+    m, d, y = (int(x) for x in date_str.split('/'))
+    return (y, m, d)
+
+def read_games_bonus(games, covered_through=None):
+    """MVP/WG per game. Games dated up to covered_through are already in the Excel totals."""
     by_year = []
     totals  = defaultdict(lambda: {'mvp': 0, 'wg': 0})
     for g in games:
+        if covered_through and g.get('date') and _date_key(g['date']) <= _date_key(covered_through):
+            continue
         yr  = extract_year(g.get('date', ''))
         mvp = normalize(g.get('mvp') or '')
         wg  = normalize(g.get('wg')  or '')
@@ -258,7 +269,7 @@ def generate():
     stats['rivals']  = [r for r in stats['rivals']  if r['p1'] in keep and r['p2'] in keep]
 
     by_year_excel, totals_excel = read_excel_bonus()
-    by_year_games, totals_games = read_games_bonus(games)
+    by_year_games, totals_games = read_games_bonus(games, EXCEL_BONUS_THROUGH if by_year_excel else None)
 
     merged = defaultdict(lambda: {'mvp': 0, 'wg': 0})
     for name, v in totals_excel.items():
